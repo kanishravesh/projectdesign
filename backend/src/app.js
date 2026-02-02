@@ -11,7 +11,10 @@ const aiRoutes = require('./routes/aiRoutes');
 const app = express();
 
 app.use(cors({
-  origin: 'http://localhost:5173', // Allow your Vite Frontend
+  origin: [
+    'http://localhost:5173',                  
+    'https://projectdesigns.vercel.app' 
+  ],
   credentials: true
 }));
 
